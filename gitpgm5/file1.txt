@@ -1,1 +1,2 @@
 Line1:original
+line2:changes from branch 4
