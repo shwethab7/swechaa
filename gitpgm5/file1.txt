@@ -1,2 +1,7 @@
 Line1:original
+<<<<<<< HEAD
 line2:changes from branch 4
+=======
+lin2:changes from branch3
+>>>>>>> branch4
+
