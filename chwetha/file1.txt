@@ -1,0 +1,2 @@
+line1: original
+line2:change from branch1
